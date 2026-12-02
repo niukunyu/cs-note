@@ -1,0 +1,1 @@
+1..20 | ForEach-Object { mkdir "day_$_" }
